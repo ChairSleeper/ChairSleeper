@@ -16,8 +16,6 @@ I'm a B.Tech student obsessed with the internals of computers — operating syst
 I write code because I'm curious, not because I have to.  
 And every day, I try to push one layer deeper into how computers actually work.
 
-> 💖 If my work has ever helped or inspired you, consider [**sponsoring me on GitHub**](https://github.com/sponsors/ChairSleeper) — it keeps me building!
-
 ---
 
 <p align="center">
@@ -44,7 +42,7 @@ And every day, I try to push one layer deeper into how computers actually work.
 <p align="left">
   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow" height="48" />
   <img alt="Unsloth" src="https://img.shields.io/badge/Unsloth%20Fine--tuning-orange?style=for-the-badge&logoColor=white" height="48"/>
-  <img alt="llama.cpp" src="https://img.shields.io/badge/llama.cpp%20%7C%20Quantization-8B5CF6?style=for-the-badge&logoColor=white" height="48"/>
+  <img alt="llama.cpp" src="https://img.shields.io/badge/llama.cpp%20%7C%20Quantization-8B5CF6?style=for-the-badge&logo=llama&logoColor=white" height="48"/>
 </p>
 
 ### 🛠️ Tools
@@ -72,7 +70,7 @@ A fully custom x86_64 operating system featuring:
 - 🖥️ **Interactive shell** with 24 built-in commands
 - ⏱️ **IDT + PIT** interrupt handling
 
-**[⭐ Star it on GitHub](https://github.com/ChairSleeper/AxiomX-OS)** · **[💖 Sponsor my work](https://github.com/sponsors/ChairSleeper)**
+**[⭐ Star it on GitHub](https://github.com/ChairSleeper/AxiomX-OS)**
 
 ---
 
